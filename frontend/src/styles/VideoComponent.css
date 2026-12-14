@@ -1,0 +1,84 @@
+
+
+.meetVideoContainer {
+    position: relative;
+    height:100vh;
+    background: lightpink   ;
+}
+
+.localVideo{
+    position:absolute;
+    bottom:80px;
+    left:10px;
+    height:200px;
+    width:300px;
+    border: 4px #0F172A solid;
+    border-radius: 15px;
+    
+}
+
+.localVideoName{
+    position:absolute;
+    bottom:288px;
+    left:14px;
+    z-index:1;
+    padding:4px 8px;
+    border-radius:4px;
+    background:rgba(15, 23, 42, 0.8);
+    color:white;
+}
+
+.lobbyUsername{
+    margin-bottom:8px;
+    font-weight:600;
+}
+
+.conferrenceView{
+    display:flex;
+    padding:10px;
+    gap:10px;
+}
+
+.buttonContainer{
+   position:absolute;
+   width:100vh;
+   bottom:0;
+   text-align: center;
+   /* margin-left:2 rem; */
+   left:0; 
+   
+}
+
+.buttonContainer svg {
+    font-size:40px;
+    color:black;
+}
+
+.conferrenceView video{
+    height:300px;
+    width:400px;
+    border: 4px #0F172A solid;
+    border-radius: 10px;
+}
+
+.chatRoom{
+    position:absolute;
+    height:90vh;
+    width:45vh;
+    right:0;
+    background:white;
+    border:3px solid black;
+    border-radius:10px;
+    padding-right:10px;
+    margin-right: 10px;
+    padding-inline: 10px;
+}
+
+.chattingArea{
+    
+    /* border:2px solid black;
+    border-radius:10px; */
+    margin-top:10px;
+    position:absolute;
+    bottom:0;
+}
